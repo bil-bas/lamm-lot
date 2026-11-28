@@ -5,12 +5,12 @@ _log = Logger(__name__)
 
 SITES = {
     "lm": "Lancaster Makerspace",
-    "ha": "Halton",
-    "ll": "Lancaster Central Library",
+    "sc": "Skerton Community Center"
 }
 
 CATEGORIES = {
     "anc": "Art & Craft",
+    "ass": "Assistive devices",
     "edc": "Education",
     "env": "Environment",
     "diy": "DIY",

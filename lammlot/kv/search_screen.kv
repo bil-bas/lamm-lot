@@ -37,6 +37,8 @@
 
                 TextInput:
                     id: sku_search
+                    multiline: False
+                    on_text_validate: search_screen.refresh_items()
 
                 Label:
                     text: 'Title'
@@ -45,6 +47,8 @@
 
                 TextInput:
                     id: name_search
+                    multiline: False
+                    on_text_validate: search_screen.refresh_items()
 
             Button:
                 text: 'Search'

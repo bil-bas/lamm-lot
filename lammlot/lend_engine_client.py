@@ -8,7 +8,6 @@ from .config import get_config, get_secrets
 
 
 class LendEngineClient:
-    ENV_TOKEN = "LEND_ENGINE_TOKEN"
     API_FRAGMENT = "api/2/"
     TOKEN_FRAGMENT = "token/refresh"
 

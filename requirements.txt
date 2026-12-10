@@ -23,11 +23,7 @@ charset-normalizer==3.4.4
 click==8.3.1
     # via pip-tools
 colorama==0.4.6
-    # via
-    #   build
-    #   click
-    #   python-for-android
-    #   qrcode
+    # via python-for-android
 cython==0.29.37
     # via -r requirements.in
 docutils==0.22.4
@@ -40,12 +36,6 @@ jinja2==3.1.6
     # via python-for-android
 kivy[base]==2.3.1
     # via -r requirements.in
-kivy-deps-angle==0.4.0
-    # via kivy
-kivy-deps-glew==0.3.1
-    # via kivy
-kivy-deps-sdl2==0.8.0
-    # via kivy
 kivy-garden==0.1.5
     # via kivy
 markupsafe==3.0.3
@@ -59,8 +49,6 @@ packaging==26.0
     #   pyinstaller-hooks-contrib
     #   python-for-android
     #   wheel
-pefile==2024.8.26
-    # via pyinstaller
 pexpect==4.9.0
     # via -r requirements.in
 pillow==10.4.0
@@ -79,8 +67,6 @@ pyinstaller==6.18.0
     # via -r requirements.in
 pyinstaller-hooks-contrib==2026.0
     # via pyinstaller
-pypiwin32==223
-    # via kivy
 pyproject-hooks==1.2.0
     # via
     #   build
@@ -89,10 +75,6 @@ python-barcode==0.16.1
     # via -r requirements.in
 python-for-android==2024.1.21
     # via -r requirements.in
-pywin32==311
-    # via pypiwin32
-pywin32-ctypes==0.2.3
-    # via pyinstaller
 pyyaml==6.0.3
     # via omegaconf
 qrcode[pil]==8.2
@@ -104,6 +86,8 @@ requests==2.32.5
     #   kivy-garden
 sanitize-filename==1.2.0
     # via -r requirements.in
+sh==1.14.3
+    # via python-for-android
 toml==0.10.2
     # via python-for-android
 urllib3==2.6.3

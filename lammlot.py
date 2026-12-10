@@ -11,6 +11,7 @@ from lammlot.home_screen import HomeScreen
 
 
 class LAMMLoTApp(App):
+
     def build(self):
         sm = ScreenManager(transition=NoTransition())
         sm.add_widget(HomeScreen())  # Initial.
